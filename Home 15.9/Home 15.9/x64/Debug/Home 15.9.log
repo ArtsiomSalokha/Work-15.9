@@ -1,0 +1,7 @@
+﻿  chat.cpp
+  main.cpp
+D:\CPP\Home 15.9\Home 15.9\main.cpp(9,32): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+D:\CPP\Home 15.9\Home 15.9\main.cpp(11,38): warning C4267: аргумент: преобразование из "size_t" в "int"; возможна потеря данных
+  Создание кода...
+sha1.obj : error LNK2001: неразрешенный внешний символ "unsigned int const * const H" (?H@@3QBIB).
+D:\CPP\Home 15.9\x64\Debug\Home 15.9.exe : fatal error LNK1120: неразрешенных внешних элементов: 1
